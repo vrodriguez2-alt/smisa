@@ -1,0 +1,261 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- TÍTULO DE LA PESTAÑA -->
+    <title>SMISA 2.0</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            background-color: rgb(243, 255, 242);
+            font-family: Bahnschrift, Arial, sans-serif;
+            color:#1f1f1f;
+        }
+
+        /* CONTENEDOR GENERAL */
+        .contenedor{
+            width:90%;
+            max-width:1200px;
+            margin:auto;
+            padding:25px;
+        }
+
+        /* ENCABEZADO */
+        .encabezado{
+            display:flex;
+            justify-content:space-between;
+            align-items:flex-start;
+            flex-wrap:wrap;
+            margin-bottom:30px;
+        }
+
+        /* TITULO */
+        .titulo{
+            flex:1;
+            text-align:center;
+            font-size:42px;
+            font-weight:bold;
+            color:#1b5e20;
+            margin-top:20px;
+            letter-spacing:2px;
+        }
+
+        /* LOGO */
+        .logo-contenedor{
+            text-align:center;
+            width:220px;
+        }
+
+        .logo{
+            width:120px;
+            border-radius:50%;
+            box-shadow:0px 4px 10px rgba(0,0,0,0.15);
+        }
+
+        .empresa{
+            margin-top:10px;
+            font-family: Bahnschrift SemiBold, Arial, sans-serif;
+            font-size:20pt;
+            color:#2e7d32;
+        }
+
+        /* SECCION PRINCIPAL */
+        .producto{
+            display:flex;
+            gap:40px;
+            align-items:center;
+            justify-content:center;
+            flex-wrap:wrap;
+            margin-top:20px;
+        }
+
+        /* IMAGEN PRODUCTO */
+        .producto-imagen{
+            flex:1;
+            min-width:300px;
+            text-align:center;
+        }
+
+        .producto-imagen img{
+            width:100%;
+            max-width:700px;
+            border-radius:20px;
+            box-shadow:0px 8px 20px rgba(0,0,0,0.2);
+        }
+
+        /* INFORMACIÓN */
+        .producto-info{
+            flex:1;
+            min-width:280px;
+            background:white;
+            padding:30px;
+            border-radius:20px;
+            box-shadow:0px 6px 15px rgba(0,0,0,0.1);
+        }
+
+        .precio{
+            font-family: Bahnschrift Condensed, Arial, sans-serif;
+            font-size:16pt;
+            color:#0d5b16;
+            margin-bottom:25px;
+        }
+
+        .descripcion{
+            font-family: Bahnschrift Condensed, Arial, sans-serif;
+            font-size:14pt;
+            line-height:1.7;
+            margin-bottom:35px;
+            text-align:justify;
+        }
+
+        /* BOTÓN */
+        .boton-comprar{
+            background-color:#d50000;
+            color:white;
+            border:none;
+            padding:18px 35px;
+            font-size:18px;
+            border-radius:12px;
+            cursor:pointer;
+            transition:0.3s;
+            font-weight:bold;
+            width:100%;
+        }
+
+        .boton-comprar:hover{
+            background-color:#a80000;
+            transform:scale(1.03);
+        }
+
+        /* PIE DE PÁGINA */
+        footer{
+            margin-top:50px;
+            text-align:center;
+            padding:25px;
+            background-color:#dff5dc;
+            border-top:3px solid #2e7d32;
+            font-size:16px;
+        }
+
+        .telefono{
+            font-weight:bold;
+            margin-bottom:10px;
+        }
+
+        .academico{
+            font-size:14px;
+            color:#555;
+        }
+
+        /* RESPONSIVE */
+        @media screen and (max-width:768px){
+
+            .titulo{
+                font-size:32px;
+                margin-bottom:20px;
+            }
+
+            .encabezado{
+                justify-content:center;
+                text-align:center;
+                gap:20px;
+            }
+
+            .logo-contenedor{
+                width:100%;
+            }
+
+            .producto{
+                flex-direction:column;
+            }
+
+            .producto-info{
+                width:100%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <!-- ENCABEZADO -->
+        <div class="encabezado">
+
+            <div class="titulo">
+                SMISA 2.0
+            </div>
+
+            <div class="logo-contenedor">
+                <!-- CAMBIA EL NOMBRE POR EL DE TU IMAGEN -->
+                <img src="Logo SMISA.jpg" alt="Logo SMISA" class="logo">
+
+                <div class="empresa">
+                    AGROINNNOVAR COLOMBIA
+                </div>
+            </div>
+
+        </div>
+
+        <!-- PRODUCTO -->
+        <div class="producto">
+
+            <div class="producto-imagen">
+                <!-- CAMBIA EL NOMBRE POR EL DE TU IMAGEN -->
+                <img src="Imagenes SMISA.png" alt="SMISA 2.0">
+            </div>
+
+            <div class="producto-info">
+
+                <div class="precio">
+                    Valor: $90.000
+                </div>
+
+                <div class="descripcion">
+                    El SMISA 2.0 tecnifica el campo colombiano mediante un diseño mecánico inteligente, permitiendo que el agricultor logre una siembra precisa y profesional sin depender de costosa maquinaria industrial.
+                </div>
+
+                <button class="boton-comprar" onclick="mostrarMensaje()">
+                    COMPRAR
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+
+        <div class="telefono">
+            +57 314 713 2693
+        </div>
+
+        <div class="academico">
+            *Esta página solo está habilitada para uso académico, no se permiten compras
+        </div>
+
+    </footer>
+
+    <!-- SCRIPT -->
+    <script>
+        function mostrarMensaje(){
+            alert("ESTA PÁGINA ES SOLO PARA CONTENIDOS ACADÉMICOS, NO SE PUEDE REALIZAR LA COMPRA");
+        }
+    </script>
+
+</body>
+</html>
+```
